@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>식물백화점 | 우리 집에 들이는 초록</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <a class="logo" href="#home">식물백화점</a>
+  <nav>
+    <a href="#home">상품</a>
+    <a href="#cart">장바구니 <b id="cartCount">0</b></a>
+    <span id="userMenu"></span>
+  </nav>
+</header>
+<main class="wrap">
+  <section id="home">
+    <div class="slider">
+      <img src="img/slide1.svg" class="on" alt="창가의 몬스테라와 화분">
+      <img src="img/slide2.svg" alt="꽃이 핀 화분들">
+      <img src="img/slide3.svg" alt="선인장과 다육식물">
+      <img src="img/slide4.svg" alt="주방 허브 화분">
+      <div class="copy"><h1 id="slideTitle"></h1><p id="slideText"></p></div>
+      <div id="dots"></div>
+    </div>
+    <div class="tools">
+      <div id="filters"></div>
+      <input id="search" type="search" placeholder="식물 이름 검색" aria-label="식물 이름 검색">
+    </div>
+    <div id="list" class="grid"></div>
+  </section>
+  <section id="view" hidden></section>
+</main>
+<footer><div class="wrap"><strong>식물백화점</strong><p>교육용 체험 쇼핑몰입니다. 실제 결제와 배송은 하지 않습니다.</p></div></footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
